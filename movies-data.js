@@ -1,27 +1,27 @@
 window.MOVIES = [
   {
     "index": 1,
+    "title": "Your Mother Your Mother Your Mother",
+    "year": "2026",
+    "keyword": "yeni film",
+    "summary": "yeni eklendi",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/2/1/6/1315216-your-mother-your-mother-your-mother-0-250-0-375-crop.jpg?v=b7268070"
+  },
+  {
+    "index": 2,
+    "title": "The Forbidden Door",
+    "year": "2009",
+    "keyword": "yeni film",
+    "summary": "yeni eklendi",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/6/1/8/25618-the-forbidden-door-0-250-0-375-crop.jpg?v=7cac66eb"
+  },
+  {
+    "index": 3,
     "title": "The Baby of Mâcon",
     "year": "1993",
     "keyword": "Barok",
     "summary": "Sakin başlayıp güven hissini kapının dışında unutan filmlerden biri.",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/8/9/8/3/48983-the-baby-of-macon-0-250-0-375-crop.jpg?v=0d1b5431"
-  },
-  {
-    "index": 2,
-    "title": "The Devils",
-    "year": "1971",
-    "keyword": "yeni film",
-    "summary": "yeni eklendi",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/0/8/9/9/30899-the-devils-0-250-0-375-crop.jpg?v=ad164156"
-  },
-  {
-    "index": 3,
-    "title": "Ghost in the Cell",
-    "year": "2026",
-    "keyword": "yeni film",
-    "summary": "yeni eklendi",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/2/7/7/6/6/3/1277663-ghost-in-the-cell-0-250-0-375-crop.jpg?v=ec7cccf5"
   },
   {
     "index": 4,
