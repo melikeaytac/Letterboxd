@@ -1,6 +1,14 @@
 window.MOVIES = [
   {
     "index": 1,
+    "title": "Ray Gunn",
+    "year": "2026",
+    "keyword": "yeni film",
+    "summary": "yeni eklendi",
+    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-250-0-375-crop.jpg?v=c9389a31"
+  },
+  {
+    "index": 2,
     "title": "Banyo",
     "year": "2005",
     "keyword": "yeni film",
@@ -8,7 +16,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/3/7/5/0/13750-banyo-0-250-0-375-crop.jpg?v=efdce59b"
   },
   {
-    "index": 2,
+    "index": 3,
     "title": "The Death of Mr. Lazarescu",
     "year": "2005",
     "keyword": "yeni film",
@@ -16,7 +24,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/1/5/2/8/31528-the-death-of-mr-lazarescu-0-250-0-375-crop.jpg?v=04829dd8"
   },
   {
-    "index": 3,
+    "index": 4,
     "title": "Hard to Be a God",
     "year": "2013",
     "keyword": "yeni film",
@@ -24,7 +32,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/8/4/9/5/88495-hard-to-be-a-god-0-250-0-375-crop.jpg?v=4fd22771"
   },
   {
-    "index": 4,
+    "index": 5,
     "title": "Your Mother Your Mother Your Mother",
     "year": "2026",
     "keyword": "yeni film",
@@ -32,7 +40,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/3/1/5/2/1/6/1315216-your-mother-your-mother-your-mother-0-250-0-375-crop.jpg?v=b7268070"
   },
   {
-    "index": 5,
+    "index": 6,
     "title": "The Forbidden Door",
     "year": "2009",
     "keyword": "yeni film",
@@ -40,7 +48,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/6/1/8/25618-the-forbidden-door-0-250-0-375-crop.jpg?v=7cac66eb"
   },
   {
-    "index": 6,
+    "index": 7,
     "title": "The Baby of Mâcon",
     "year": "1993",
     "keyword": "Barok",
@@ -48,7 +56,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/8/9/8/3/48983-the-baby-of-macon-0-250-0-375-crop.jpg?v=0d1b5431"
   },
   {
-    "index": 7,
+    "index": 8,
     "title": "Paper Tiger",
     "year": "2026",
     "keyword": "yeni film",
@@ -56,7 +64,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/2/6/7/0/5/0/1267050-paper-tiger-2026-0-250-0-375-crop.jpg?v=85cd2058"
   },
   {
-    "index": 8,
+    "index": 9,
     "title": "First Love",
     "year": "2019",
     "keyword": "yeni film",
@@ -64,7 +72,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/2/4/4/3/7/524437-first-love-2019-0-250-0-375-crop.jpg?v=2405d1e7"
   },
   {
-    "index": 9,
+    "index": 10,
     "title": "Commissioner Shakespeare",
     "year": "2001",
     "keyword": "yeni film",
@@ -72,7 +80,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/8/8/6/1/258861-commissioner-shakespeare-0-250-0-375-crop.jpg?v=f193fb54"
   },
   {
-    "index": 10,
+    "index": 11,
     "title": "Broken Years",
     "year": "2025",
     "keyword": "yeni film",
@@ -80,7 +88,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/3/6/8/1/6/1436816-broken-years-0-250-0-375-crop.jpg?v=49968bdb"
   },
   {
-    "index": 11,
+    "index": 12,
     "title": "The Holy Mountain",
     "year": "1973",
     "keyword": "yeni film",
@@ -88,7 +96,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/8/0/5/47805-the-holy-mountain-0-250-0-375-crop.jpg?v=a913ecfb"
   },
   {
-    "index": 12,
+    "index": 13,
     "title": "Jodorowsky's Dune",
     "year": "2013",
     "keyword": "yeni film",
@@ -96,7 +104,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/3/7/9/3/2/137932-jodorowskys-dune-0-250-0-375-crop.jpg?v=f0c51841"
   },
   {
-    "index": 13,
+    "index": 14,
     "title": "Mad Monster Party?",
     "year": "1967",
     "keyword": "yeni film",
@@ -104,7 +112,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/1/0/8/9/41089-mad-monster-party-0-250-0-375-crop.jpg?v=95b1ae9a"
   },
   {
-    "index": 14,
+    "index": 15,
     "title": "Hundreds of Beavers",
     "year": "2022",
     "keyword": "yeni film",
@@ -112,7 +120,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/1/9/0/6/8/919068-hundreds-of-beavers-0-250-0-375-crop.jpg?v=57f0e3f8"
   },
   {
-    "index": 15,
+    "index": 16,
     "title": "Tampopo",
     "year": "1985",
     "keyword": "yeni film",
@@ -120,7 +128,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/4/9/7/0/44970-tampopo-0-250-0-375-crop.jpg?v=177d3e0f"
   },
   {
-    "index": 16,
+    "index": 17,
     "title": "Wild Horse Nine",
     "year": "2026",
     "keyword": "yeni film",
@@ -128,7 +136,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-250-0-375-crop.jpg?v=f0a6079e"
   },
   {
-    "index": 17,
+    "index": 18,
     "title": "Lilya 4-ever",
     "year": "2002",
     "keyword": "yeni film",
@@ -136,7 +144,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/4/8/0/7/44807-lilya-4-ever-0-250-0-375-crop.jpg?v=fbce0d52"
   },
   {
-    "index": 18,
+    "index": 19,
     "title": "Extraordinary Tales",
     "year": "2015",
     "keyword": "yeni film",
@@ -144,7 +152,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/6/3/9/6/256396-extraordinary-tales-0-250-0-375-crop.jpg?v=106ceae5"
   },
   {
-    "index": 19,
+    "index": 20,
     "title": "Wildwood",
     "year": "2026",
     "keyword": "yeni film",
@@ -152,7 +160,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/0/709460-wildwood-2026-0-250-0-375-crop.jpg?v=a8c64762"
   },
   {
-    "index": 20,
+    "index": 21,
     "title": "Heavy Traffic",
     "year": "1973",
     "keyword": "yeni film",
@@ -160,7 +168,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/1/9/0/6/31906-heavy-traffic-0-250-0-375-crop.jpg?v=711beef4"
   },
   {
-    "index": 21,
+    "index": 22,
     "title": "Bat Thumb",
     "year": "2001",
     "keyword": "yeni film",
@@ -168,7 +176,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/0/3/7/2/40372-bat-thumb-0-250-0-375-crop.jpg?v=10905f2f"
   },
   {
-    "index": 22,
+    "index": 23,
     "title": "hell is empty, all the devils are here",
     "year": "2022",
     "keyword": "yeni film",
@@ -176,7 +184,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/1/7/8/7/2/917872-hell-is-empty-all-the-devils-are-here-0-250-0-375-crop.jpg?v=50e6b78f"
   },
   {
-    "index": 23,
+    "index": 24,
     "title": "The Man Who Killed Hitler and Then the Bigfoot",
     "year": "2018",
     "keyword": "yeni film",
@@ -184,7 +192,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/9/4/3/9/459439-the-man-who-killed-hitler-and-then-the-bigfoot-0-250-0-375-crop.jpg?v=310250cd"
   },
   {
-    "index": 24,
+    "index": 25,
     "title": "The Suicide Shop",
     "year": "2012",
     "keyword": "yeni film",
@@ -192,7 +200,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/3/6/5/8/93658-the-suicide-shop-0-250-0-375-crop.jpg?v=77eca386"
   },
   {
-    "index": 25,
+    "index": 26,
     "title": "The Stendhal Syndrome",
     "year": "1996",
     "keyword": "yeni film",
@@ -200,7 +208,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/2/5/1/25251-the-stendhal-syndrome-0-250-0-375-crop.jpg?v=a6a7dcc7"
   },
   {
-    "index": 26,
+    "index": 27,
     "title": "Chess Story",
     "year": "2021",
     "keyword": "yeni film",
@@ -208,7 +216,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/6/9/6/2/3/669623-chess-story-2021-0-250-0-375-crop.jpg?v=b6cfa221"
   },
   {
-    "index": 27,
+    "index": 28,
     "title": "Blood Tea and Red String",
     "year": "2006",
     "keyword": "Kanlı",
@@ -216,7 +224,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/1/7/9/25179-blood-tea-and-red-string-0-250-0-375-crop.jpg?v=8cf9e3a6"
   },
   {
-    "index": 28,
+    "index": 29,
     "title": "The Secret Adventures of Tom Thumb",
     "year": "1993",
     "keyword": "yeni film",
@@ -224,7 +232,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/0/4/7/8/40478-the-secret-adventures-of-tom-thumb-0-250-0-375-crop.jpg?v=939053d9"
   },
   {
-    "index": 29,
+    "index": 30,
     "title": "Bobby Yeah",
     "year": "2011",
     "keyword": "yeni film",
@@ -232,7 +240,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/7/3/0/8/97308-bobby-yeah-0-250-0-375-crop.jpg?v=118f5efd"
   },
   {
-    "index": 30,
+    "index": 31,
     "title": "Alice",
     "year": "1988",
     "keyword": "yeni film",
@@ -240,7 +248,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/0/0/0/0/40000-alice-1988-0-250-0-375-crop.jpg?v=eab15b06"
   },
   {
-    "index": 31,
+    "index": 32,
     "title": "The Vanishing",
     "year": "1988",
     "keyword": "yeni film",
@@ -248,7 +256,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/6/2/8/47628-the-vanishing-0-250-0-375-crop.jpg?v=5c9968d7"
   },
   {
-    "index": 32,
+    "index": 33,
     "title": "The Score",
     "year": "2001",
     "keyword": "yeni film",
@@ -256,7 +264,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/3/6/3/45363-the-score-0-250-0-375-crop.jpg?v=35c81762"
   },
   {
-    "index": 33,
+    "index": 34,
     "title": "Double Indemnity",
     "year": "1944",
     "keyword": "yeni film",
@@ -264,7 +272,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/3/51173-double-indemnity-0-250-0-375-crop.jpg?v=50dc1b7b"
   },
   {
-    "index": 34,
+    "index": 35,
     "title": "Pieta",
     "year": "2012",
     "keyword": "yeni film",
@@ -272,7 +280,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/6/9/0/8/96908-pieta-0-250-0-375-crop.jpg?v=65f2d0f3"
   },
   {
-    "index": 35,
+    "index": 36,
     "title": "La Grande Bouffe",
     "year": "1973",
     "keyword": "yeni film",
@@ -280,7 +288,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/6/5/4/6/46546-la-grande-bouffe-0-250-0-375-crop.jpg?v=2fad82d0"
   },
   {
-    "index": 36,
+    "index": 37,
     "title": "In the Realm of the Senses",
     "year": "1976",
     "keyword": "yeni film",
@@ -288,7 +296,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/8/6/0/1/48601-in-the-realm-of-the-senses-0-250-0-375-crop.jpg?v=b3f54c6b"
   },
   {
-    "index": 37,
+    "index": 38,
     "title": "Matewan",
     "year": "1987",
     "keyword": "yeni film",
@@ -296,7 +304,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/6/8/8/9/36889-matewan-0-250-0-375-crop.jpg?v=68c27dc6"
   },
   {
-    "index": 38,
+    "index": 39,
     "title": "Face/Off",
     "year": "1997",
     "keyword": "yeni film",
@@ -304,7 +312,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/3/9/8/51398-face-off-0-250-0-375-crop.jpg?v=4b4dcd13"
   },
   {
-    "index": 39,
+    "index": 40,
     "title": "Hard Boiled",
     "year": "1992",
     "keyword": "yeni film",
@@ -312,7 +320,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/0/1/3/45013-hard-boiled-0-250-0-375-crop.jpg?v=29abddd5"
   },
   {
-    "index": 40,
+    "index": 41,
     "title": "The New York Ripper",
     "year": "1982",
     "keyword": "yeni film",
@@ -320,7 +328,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/1/6/7/3/31673-the-new-york-ripper-0-250-0-375-crop.jpg?v=30c1eae7"
   },
   {
-    "index": 41,
+    "index": 42,
     "title": "Cigarette Burns",
     "year": "2005",
     "keyword": "yeni film",
@@ -328,7 +336,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/4/8/7/3/254873-cigarette-burns-0-250-0-375-crop.jpg?v=fd32cc74"
   },
   {
-    "index": 42,
+    "index": 43,
     "title": "Grow",
     "year": "2026",
     "keyword": "yeni film",
@@ -336,7 +344,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/9/3/1/3/8/693138-grow-2026-0-250-0-375-crop.jpg?v=2e4a092d"
   },
   {
-    "index": 43,
+    "index": 44,
     "title": "Men Behind the Sun",
     "year": "1988",
     "keyword": "yeni film",
@@ -344,7 +352,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/5/6/2/7/35627-men-behind-the-sun-0-250-0-375-crop.jpg?v=f335a122"
   },
   {
-    "index": 44,
+    "index": 45,
     "title": "Sometimes I Think About Dying",
     "year": "2023",
     "keyword": "yeni film",
@@ -352,7 +360,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/0/2/7/5/9/802759-sometimes-i-think-about-dying-2023-0-250-0-375-crop.jpg?v=5e3e9b87"
   },
   {
-    "index": 45,
+    "index": 46,
     "title": "Santa Sangre",
     "year": "1989",
     "keyword": "yeni film",
@@ -360,7 +368,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/9/7/6/5/39765-santa-sangre-0-250-0-375-crop.jpg?v=16b564d8"
   },
   {
-    "index": 46,
+    "index": 47,
     "title": "Dancer in the Dark",
     "year": "2000",
     "keyword": "yeni film",
@@ -368,7 +376,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/7/0/1/2701-dancer-in-the-dark-0-250-0-375-crop.jpg?v=018e991a"
   },
   {
-    "index": 47,
+    "index": 48,
     "title": "Tony",
     "year": "2026",
     "keyword": "yeni film",
@@ -376,7 +384,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/2/0/9/0/0/1/1209001-tony-2026-0-250-0-375-crop.jpg?v=79dce5aa"
   },
   {
-    "index": 48,
+    "index": 49,
     "title": "The Samurai and the Prisoner",
     "year": "2026",
     "keyword": "yeni film",
@@ -384,7 +392,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/8/8/8/2/0/1488820-the-samurai-and-the-prisoner-0-250-0-375-crop.jpg?v=f2e67fc8"
   },
   {
-    "index": 49,
+    "index": 50,
     "title": "Big George Foreman",
     "year": "2023",
     "keyword": "yeni film",
@@ -392,7 +400,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/8/9/7/5/2/789752-big-george-foreman-0-250-0-375-crop.jpg?v=734bfd7d"
   },
   {
-    "index": 50,
+    "index": 51,
     "title": "Atonement",
     "year": "2007",
     "keyword": "yeni film",
@@ -400,7 +408,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/9/3/9/1/49391-atonement-0-250-0-375-crop.jpg?v=a3196303"
   },
   {
-    "index": 51,
+    "index": 52,
     "title": "The Furious",
     "year": "2025",
     "keyword": "yeni film",
@@ -408,7 +416,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/1/5/4/1164154-the-furious-0-250-0-375-crop.jpg?v=291506a8"
   },
   {
-    "index": 52,
+    "index": 53,
     "title": "The Strange Color of Your Body's Tears",
     "year": "2013",
     "keyword": "yeni film",
@@ -416,7 +424,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/8/5/0/9/148509-the-strange-color-of-your-bodys-tears-0-250-0-375-crop.jpg?v=386173e3"
   },
   {
-    "index": 53,
+    "index": 54,
     "title": "All You Need Is Blood",
     "year": "2023",
     "keyword": "yeni film",
@@ -424,7 +432,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/6/4/7/2/8/1064728-all-you-need-is-blood-0-250-0-375-crop.jpg?v=757c2545"
   },
   {
-    "index": 54,
+    "index": 55,
     "title": "Dinner in America",
     "year": "2020",
     "keyword": "yeni film",
@@ -432,7 +440,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/7/9/0/5/2/579052-dinner-in-america-0-250-0-375-crop.jpg?v=b819404e"
   },
   {
-    "index": 55,
+    "index": 56,
     "title": "The Addams Family",
     "year": "1991",
     "keyword": "yeni film",
@@ -440,7 +448,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/0/1/7/50017-the-addams-family-0-250-0-375-crop.jpg?v=b22b11ae"
   },
   {
-    "index": 56,
+    "index": 57,
     "title": "Taksim Hold'em",
     "year": "2017",
     "keyword": "yeni film",
@@ -448,7 +456,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/4/6/7/1/3/446713-taksim-holdem-0-250-0-375-crop.jpg?v=c0b47f6b"
   },
   {
-    "index": 57,
+    "index": 58,
     "title": "Dark City",
     "year": "1998",
     "keyword": "yeni film",
@@ -456,7 +464,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/1/6/0/50160-dark-city-1998-0-250-0-375-crop.jpg?v=9038b445"
   },
   {
-    "index": 58,
+    "index": 59,
     "title": "Synecdoche, New York",
     "year": "2008",
     "keyword": "yeni film",
@@ -464,7 +472,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/9/0/3/9/49039-synecdoche-new-york-0-250-0-375-crop.jpg?v=cd5f2776"
   },
   {
-    "index": 59,
+    "index": 60,
     "title": "House of Games",
     "year": "1987",
     "keyword": "yeni film",
@@ -472,7 +480,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/5/1/0/0/35100-house-of-games-0-250-0-375-crop.jpg?v=2d0eafc4"
   },
   {
-    "index": 60,
+    "index": 61,
     "title": "The Sheep Detectives",
     "year": "2026",
     "keyword": "yeni film",
@@ -480,7 +488,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/8/3/1/3/5/1183135-the-sheep-detectives-0-250-0-375-crop.jpg?v=bd976cff"
   },
   {
-    "index": 61,
+    "index": 62,
     "title": "Schramm",
     "year": "1993",
     "keyword": "yeni film",
@@ -488,7 +496,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/4/9/8/8/24988-schramm-0-250-0-375-crop.jpg?v=7a5f6ebc"
   },
   {
-    "index": 62,
+    "index": 63,
     "title": "Monkey’s Magic Merry Go Round",
     "year": "2024",
     "keyword": "yeni film",
@@ -496,7 +504,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/9/5/9/9/1/1195991-monkeys-magic-merry-go-round-0-250-0-375-crop.jpg?v=b1712553"
   },
   {
-    "index": 63,
+    "index": 64,
     "title": "Elite Squad: The Enemy Within",
     "year": "2010",
     "keyword": "yeni film",
@@ -504,7 +512,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/7/5/0/3/17503-elite-squad-the-enemy-within-0-250-0-375-crop.jpg?v=e9fa2c9a"
   },
   {
-    "index": 64,
+    "index": 65,
     "title": "Brian Won't Wear Condoms",
     "year": "2025",
     "keyword": "yeni film",
@@ -512,7 +520,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/6/6/7/3/1/1466731-brian-wont-wear-condoms-0-250-0-375-crop.jpg?v=73a8a7c9"
   },
   {
-    "index": 65,
+    "index": 66,
     "title": "The Haunting of Hill House",
     "year": "2018",
     "keyword": "yeni film",
@@ -520,7 +528,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/8/2/7/0/1/482701-the-haunting-2018-0-250-0-375-crop.jpg?v=037c6d0f"
   },
   {
-    "index": 66,
+    "index": 67,
     "title": "The Lovely Bones",
     "year": "2009",
     "keyword": "yeni film",
@@ -528,7 +536,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/9/4/2/47942-the-lovely-bones-0-250-0-375-crop.jpg?v=a46888c0"
   },
   {
-    "index": 67,
+    "index": 68,
     "title": "Romper Stomper",
     "year": "1992",
     "keyword": "yeni film",
@@ -536,7 +544,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/6/2/5/5/46255-romper-stomper-0-250-0-375-crop.jpg?v=d83fd2f3"
   },
   {
-    "index": 68,
+    "index": 69,
     "title": "9",
     "year": "2002",
     "keyword": "yeni film",
@@ -544,7 +552,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/9/2/7/4927-9-2002-0-250-0-375-crop.jpg?v=e5470444"
   },
   {
-    "index": 69,
+    "index": 70,
     "title": "The Fox",
     "year": "2026",
     "keyword": "yeni film",
@@ -552,7 +560,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/4/3/4/2/2/943422-the-fox-2025-0-250-0-375-crop.jpg?v=8d6d6e7b"
   },
   {
-    "index": 70,
+    "index": 71,
     "title": "Affection",
     "year": "2025",
     "keyword": "yeni film",
@@ -560,7 +568,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/2/3/3/5/4/0/1233540-affection-2025-0-250-0-375-crop.jpg?v=8ec953b8"
   },
   {
-    "index": 71,
+    "index": 72,
     "title": "Saccharine",
     "year": "2026",
     "keyword": "yeni film",
@@ -568,7 +576,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/2/5/0/6/3/5/1250635-saccharine-2026-0-250-0-375-crop.jpg?v=5477bc1a"
   },
   {
-    "index": 72,
+    "index": 73,
     "title": "Fruitvale Station",
     "year": "2013",
     "keyword": "yeni film",
@@ -576,7 +584,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/7/5/7/4/117574-fruitvale-station-0-250-0-375-crop.jpg?v=5a734bc6"
   },
   {
-    "index": 73,
+    "index": 74,
     "title": "The Orphanage",
     "year": "2007",
     "keyword": "yeni film",
@@ -584,7 +592,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/9/9/1/51991-the-orphanage-0-250-0-375-crop.jpg?v=cbca2bb1"
   },
   {
-    "index": 74,
+    "index": 75,
     "title": "Thirteen",
     "year": "2003",
     "keyword": "yeni film",
@@ -592,7 +600,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/6/8/0/45680-thirteen-0-250-0-375-crop.jpg?v=9fa85c0f"
   },
   {
-    "index": 75,
+    "index": 76,
     "title": "Hardcore",
     "year": "1979",
     "keyword": "yeni film",
@@ -600,7 +608,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/2/8/9/4/22894-hardcore-0-250-0-375-crop.jpg?v=922cba46"
   },
   {
-    "index": 76,
+    "index": 77,
     "title": "Pegasus",
     "year": "2019",
     "keyword": "yeni film",
@@ -608,7 +616,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/3/3/8/8/503388-pegasus-2019-0-250-0-375-crop.jpg?v=ce491543"
   },
   {
-    "index": 77,
+    "index": 78,
     "title": "Cruel & Unusual",
     "year": "2014",
     "keyword": "yeni film",
@@ -616,7 +624,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/8/1/8/4/3/181843-cruel-unusual-0-250-0-375-crop.jpg?v=472b0e27"
   },
   {
-    "index": 78,
+    "index": 79,
     "title": "Bad Biology",
     "year": "2008",
     "keyword": "yeni film",
@@ -624,7 +632,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/1/9/2/5/41925-bad-biology-0-250-0-375-crop.jpg?v=62bbbe23"
   },
   {
-    "index": 79,
+    "index": 80,
     "title": "The Untold Story",
     "year": "1993",
     "keyword": "yeni film",
@@ -632,7 +640,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/0/1/2/25012-the-untold-story-0-250-0-375-crop.jpg?v=178da031"
   },
   {
-    "index": 80,
+    "index": 81,
     "title": "The Cloverfield Paradox",
     "year": "2018",
     "keyword": "yeni film",
@@ -640,7 +648,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/1/9/4/0/9/319409-the-cloverfield-paradox-0-250-0-375-crop.jpg?v=b8b50ac9"
   },
   {
-    "index": 81,
+    "index": 82,
     "title": "Wrath of the Titans",
     "year": "2012",
     "keyword": "yeni film",
@@ -648,7 +656,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/9/7/7/8977-wrath-of-the-titans-0-250-0-375-crop.jpg?v=8e994b52"
   },
   {
-    "index": 82,
+    "index": 83,
     "title": "Burning",
     "year": "2018",
     "keyword": "yeni film",
@@ -656,7 +664,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/2/2/0/3/5/422035-burning-2018-0-250-0-375-crop.jpg?v=b3f97a11"
   },
   {
-    "index": 83,
+    "index": 84,
     "title": "Cemetery Man",
     "year": "1994",
     "keyword": "yeni film",
@@ -664,7 +672,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/8/3/0/9/38309-cemetery-man-0-250-0-375-crop.jpg?v=2a296617"
   },
   {
-    "index": 84,
+    "index": 85,
     "title": "Brawl in Cell Block 99",
     "year": "2017",
     "keyword": "yeni film",
@@ -672,7 +680,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/3/2/4/3/4/332434-brawl-in-cell-block-99-0-250-0-375-crop.jpg?v=f0578f80"
   },
   {
-    "index": 85,
+    "index": 86,
     "title": "The Innocents",
     "year": "2021",
     "keyword": "yeni film",
@@ -680,7 +688,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/8/5/9/5/7/585957-the-innocents-2021-0-250-0-375-crop.jpg?v=a4c52ccd"
   },
   {
-    "index": 86,
+    "index": 87,
     "title": "Benny's Video",
     "year": "1992",
     "keyword": "yeni film",
@@ -688,7 +696,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/6/2/5/50625-bennys-video-0-250-0-375-crop.jpg?v=e88e4dd2"
   },
   {
-    "index": 87,
+    "index": 88,
     "title": "The 9th Circle",
     "year": "2008",
     "keyword": "yeni film",
@@ -696,7 +704,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/5/4/8/9/105489-the-9th-circle-0-250-0-375-crop.jpg?v=e3726704"
   },
   {
-    "index": 88,
+    "index": 89,
     "title": "Strange Days",
     "year": "1995",
     "keyword": "yeni film",
@@ -704,7 +712,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/7/7/5/51775-strange-days-0-250-0-375-crop.jpg?v=72ccfcf6"
   },
   {
-    "index": 89,
+    "index": 90,
     "title": "Opera",
     "year": "1987",
     "keyword": "yeni film",
@@ -712,7 +720,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/9/2/2/6/39226-opera-0-250-0-375-crop.jpg?v=c2d0d07b"
   },
   {
-    "index": 90,
+    "index": 91,
     "title": "Nobody's Home",
     "year": "2013",
     "keyword": "yeni film",
@@ -720,7 +728,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/8/2/1/3/3/182133-nobodys-home-0-250-0-375-crop.jpg?v=a51f5a95"
   },
   {
-    "index": 91,
+    "index": 92,
     "title": "He Got Game",
     "year": "1998",
     "keyword": "yeni film",
@@ -728,7 +736,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/1/2/9/47129-he-got-game-0-250-0-375-crop.jpg?v=4ab4e208"
   },
   {
-    "index": 92,
+    "index": 93,
     "title": "Fatal Attraction",
     "year": "1987",
     "keyword": "yeni film",
@@ -736,7 +744,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/7/0/4/45704-fatal-attraction-0-250-0-375-crop.jpg?v=481ef9a3"
   },
   {
-    "index": 93,
+    "index": 94,
     "title": "No One Lives",
     "year": "2012",
     "keyword": "yeni film",
@@ -744,7 +752,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/6/7/7/0/96770-no-one-lives-0-250-0-375-crop.jpg?v=d3f0e8e9"
   },
   {
-    "index": 94,
+    "index": 95,
     "title": "I Saw the Sun",
     "year": "2009",
     "keyword": "yeni film",
@@ -752,7 +760,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/4/0/4/8/34048-i-saw-the-sun-0-250-0-375-crop.jpg?v=2308de6a"
   },
   {
-    "index": 95,
+    "index": 96,
     "title": "Dog Pound",
     "year": "2010",
     "keyword": "yeni film",
@@ -760,7 +768,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/1/2/3/9/21239-dog-pound-0-250-0-375-crop.jpg?v=0125b323"
   },
   {
-    "index": 96,
+    "index": 97,
     "title": "The Glory",
     "year": "2022",
     "keyword": "yeni film",
@@ -768,7 +776,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/8/9/8/2/7/989827-the-glory-0-250-0-375-crop.jpg?v=dca1cb63"
   },
   {
-    "index": 97,
+    "index": 98,
     "title": "Next Floor",
     "year": "2008",
     "keyword": "yeni film",
@@ -776,7 +784,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/1/2/8/8/81288-next-floor-0-250-0-375-crop.jpg?v=15655808"
   },
   {
-    "index": 98,
+    "index": 99,
     "title": "The Square",
     "year": "2013",
     "keyword": "yeni film",
@@ -784,7 +792,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/8/5/5/8/118558-the-square-2013-0-250-0-375-crop.jpg?v=5a029dfa"
   },
   {
-    "index": 99,
+    "index": 100,
     "title": "Strange Harvest",
     "year": "2024",
     "keyword": "yeni film",
@@ -792,7 +800,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/2/1/0/0/8/7/1210087-strange-harvest-2024-0-250-0-375-crop.jpg?v=acd63826"
   },
   {
-    "index": 100,
+    "index": 101,
     "title": "Malum",
     "year": "2023",
     "keyword": "yeni film",
@@ -800,7 +808,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/8/6/6/2/8/986628-malum-2023-0-250-0-375-crop.jpg?v=b41f142f"
   },
   {
-    "index": 101,
+    "index": 102,
     "title": "Miracle Mile",
     "year": "1988",
     "keyword": "yeni film",
@@ -808,7 +816,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/6/5/5/6/36556-miracle-mile-0-250-0-375-crop.jpg?v=918380c5"
   },
   {
-    "index": 102,
+    "index": 103,
     "title": "Werewolf by Night",
     "year": "2022",
     "keyword": "yeni film",
@@ -816,7 +824,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/0/5/1/0/6/805106-werewolf-by-night-0-250-0-375-crop.jpg?v=da684144"
   },
   {
-    "index": 103,
+    "index": 104,
     "title": "Open Windows",
     "year": "2014",
     "keyword": "yeni film",
@@ -824,7 +832,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/3/7/9/7/113797-open-windows-0-250-0-375-crop.jpg?v=28620ad8"
   },
   {
-    "index": 104,
+    "index": 105,
     "title": "Inequality for All",
     "year": "2013",
     "keyword": "yeni film",
@@ -832,7 +840,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/8/5/4/0/118540-inequality-for-all-0-250-0-375-crop.jpg?v=f85bfa31"
   },
   {
-    "index": 105,
+    "index": 106,
     "title": "Sweet Movie",
     "year": "1974",
     "keyword": "yeni film",
@@ -840,7 +848,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/9/7/5/50975-sweet-movie-0-250-0-375-crop.jpg?v=ada5ae3e"
   },
   {
-    "index": 106,
+    "index": 107,
     "title": "Dream Home",
     "year": "2010",
     "keyword": "yeni film",
@@ -848,7 +856,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/5/9/1/5/15915-dream-home-0-250-0-375-crop.jpg?v=5f63727e"
   },
   {
-    "index": 107,
+    "index": 108,
     "title": "May the Devil Take You",
     "year": "2018",
     "keyword": "yeni film",
@@ -856,7 +864,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/4/2/4/4/454244-may-the-devil-take-you-0-250-0-375-crop.jpg?v=1e4bc770"
   },
   {
-    "index": 108,
+    "index": 109,
     "title": "Satan's Slaves",
     "year": "2017",
     "keyword": "yeni film",
@@ -864,7 +872,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/9/8/6/3/3/398633-satans-slaves-0-250-0-375-crop.jpg?v=31e5f8eb"
   },
   {
-    "index": 109,
+    "index": 110,
     "title": "Mother Mary",
     "year": "2026",
     "keyword": "yeni film",
@@ -872,7 +880,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/9/4/3/5/3/994353-mother-mary-2026-0-250-0-375-crop.jpg?v=14e86fea"
   },
   {
-    "index": 110,
+    "index": 111,
     "title": "Valerian and the City of a Thousand Planets",
     "year": "2017",
     "keyword": "yeni film",
@@ -880,7 +888,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/6/9/4/5/8/269458-valerian-and-the-city-of-a-thousand-planets-0-250-0-375-crop.jpg?v=7bc10730"
   },
   {
-    "index": 111,
+    "index": 112,
     "title": "Malignant",
     "year": "2021",
     "keyword": "yeni film",
@@ -888,7 +896,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/4/6/3/4/8/546348-malignant-2021-0-250-0-375-crop.jpg?v=553e8d2d"
   },
   {
-    "index": 112,
+    "index": 113,
     "title": "Ma Rainey's Black Bottom",
     "year": "2020",
     "keyword": "yeni film",
@@ -896,7 +904,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/4/2/4/6/5/542465-ma-raineys-black-bottom-0-250-0-375-crop.jpg?v=f9d009b2"
   },
   {
-    "index": 113,
+    "index": 114,
     "title": "4 Months, 3 Weeks and 2 Days",
     "year": "2007",
     "keyword": "yeni film",
@@ -904,7 +912,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/6/0/4/50604-4-months-3-weeks-and-2-days-0-250-0-375-crop.jpg?v=c4fe1a7a"
   },
   {
-    "index": 114,
+    "index": 115,
     "title": "Good Luck, Have Fun, Don't Die",
     "year": "2025",
     "keyword": "yeni film",
@@ -912,7 +920,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/0/9/2/3/7/1009237-good-luck-have-fun-dont-die-0-250-0-375-crop.jpg?v=128302a9"
   },
   {
-    "index": 115,
+    "index": 116,
     "title": "The Killing Cell",
     "year": "2026",
     "keyword": "yeni film",
@@ -920,7 +928,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/3/3/3/6/2/1433362-the-killing-cell-0-250-0-375-crop.jpg?v=f00ba9c1"
   },
   {
-    "index": 116,
+    "index": 117,
     "title": "Under the Silver Lake",
     "year": "2018",
     "keyword": "yeni film",
@@ -928,7 +936,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/3/0/8/1/0/330810-under-the-silver-lake-0-250-0-375-crop.jpg?v=eb786059"
   },
   {
-    "index": 117,
+    "index": 118,
     "title": "Straw Dogs",
     "year": "1971",
     "keyword": "yeni film",
@@ -936,7 +944,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/5/51175-straw-dogs-0-250-0-375-crop.jpg?v=16af65c1"
   },
   {
-    "index": 118,
+    "index": 119,
     "title": "A Time to Kill",
     "year": "1996",
     "keyword": "yeni film",
@@ -944,7 +952,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/8/9/7/50897-a-time-to-kill-1996-0-250-0-375-crop.jpg?v=a65a2d63"
   },
   {
-    "index": 119,
+    "index": 120,
     "title": "The Color of Money",
     "year": "1986",
     "keyword": "yeni film",
@@ -952,7 +960,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/4/9/3/0/44930-the-color-of-money-0-250-0-375-crop.jpg?v=8861899e"
   },
   {
-    "index": 120,
+    "index": 121,
     "title": "Black Rabbit",
     "year": "2025",
     "keyword": "yeni film",
@@ -960,7 +968,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/2/2/4/1/2/1422412-black-rabbit-2025-0-250-0-375-crop.jpg?v=5580d2d7"
   },
   {
-    "index": 121,
+    "index": 122,
     "title": "Harper's Island",
     "year": "2009",
     "keyword": "yeni film",
@@ -968,7 +976,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/4/9/2/8/6/749286-harpers-island-0-250-0-375-crop.jpg?v=b7baa550"
   },
   {
-    "index": 122,
+    "index": 123,
     "title": "Band of Brothers",
     "year": "2001",
     "keyword": "yeni film",
@@ -976,7 +984,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/9/0/1/1/259011-band-of-brothers-0-250-0-375-crop.jpg?v=58d8b1a8"
   },
   {
-    "index": 123,
+    "index": 124,
     "title": "The City of Lost Children",
     "year": "1995",
     "keyword": "yeni film",
@@ -984,7 +992,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/2/5/0/51250-the-city-of-lost-children-0-250-0-375-crop.jpg?v=1f01121b"
   },
   {
-    "index": 124,
+    "index": 125,
     "title": "Ink",
     "year": "2009",
     "keyword": "yeni film",
@@ -992,7 +1000,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/6/4/6/3/36463-ink-0-250-0-375-crop.jpg?v=c83d4ed1"
   },
   {
-    "index": 125,
+    "index": 126,
     "title": "Iron Lung",
     "year": "2026",
     "keyword": "yeni film",
@@ -1000,7 +1008,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/0/6/1/5/9/1006159-iron-lung-0-250-0-375-crop.jpg?v=d31ed0ee"
   },
   {
-    "index": 126,
+    "index": 127,
     "title": "Solomon Kane",
     "year": "2009",
     "keyword": "yeni film",
@@ -1008,7 +1016,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/0/1/0/4/30104-solomon-kane-0-250-0-375-crop.jpg?v=ca513d24"
   },
   {
-    "index": 127,
+    "index": 128,
     "title": "The Ballad of Narayama",
     "year": "1983",
     "keyword": "yeni film",
@@ -1016,7 +1024,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/2/9/5/3/22953-the-ballad-of-narayama-0-250-0-375-crop.jpg?v=e8c209d2"
   },
   {
-    "index": 128,
+    "index": 129,
     "title": "Sting",
     "year": "2024",
     "keyword": "yeni film",
@@ -1024,7 +1032,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/8/0/3/2/4/980324-sting-2024-0-250-0-375-crop.jpg?v=6a478e2d"
   },
   {
-    "index": 129,
+    "index": 130,
     "title": "Nightbreed",
     "year": "1990",
     "keyword": "yeni film",
@@ -1032,7 +1040,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/8/9/8/6/38986-nightbreed-0-250-0-375-crop.jpg?v=47a1e622"
   },
   {
-    "index": 130,
+    "index": 131,
     "title": "Suspiria",
     "year": "1977",
     "keyword": "yeni film",
@@ -1040,7 +1048,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/4/9/0/0/44900-suspiria-0-250-0-375-crop.jpg?v=e7e867b2"
   },
   {
-    "index": 131,
+    "index": 132,
     "title": "Magazine Dreams",
     "year": "2023",
     "keyword": "yeni film",
@@ -1048,7 +1056,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/0/3/0/7/7/703077-magazine-dreams-0-250-0-375-crop.jpg?v=9296f4cd"
   },
   {
-    "index": 132,
+    "index": 133,
     "title": "The Treatment",
     "year": "2014",
     "keyword": "yeni film",
@@ -1056,7 +1064,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/7/5/6/2/1/175621-the-treatment-2014-0-250-0-375-crop.jpg?v=9d301519"
   },
   {
-    "index": 133,
+    "index": 134,
     "title": "Brick",
     "year": "2005",
     "keyword": "yeni film",
@@ -1064,7 +1072,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/3/2/2/47322-brick-0-250-0-375-crop.jpg?v=a365e084"
   },
   {
-    "index": 134,
+    "index": 135,
     "title": "Gosford Park",
     "year": "2001",
     "keyword": "yeni film",
@@ -1072,7 +1080,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/8/8/7/6/48876-gosford-park-0-250-0-375-crop.jpg?v=425812d0"
   },
   {
-    "index": 135,
+    "index": 136,
     "title": "Resurrection",
     "year": "2025",
     "keyword": "yeni film",
@@ -1080,7 +1088,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/9/0/1/8/8/790188-resurrection-2025-0-250-0-375-crop.jpg?v=4c4dc89a"
   },
   {
-    "index": 136,
+    "index": 137,
     "title": "Exhuma",
     "year": "2024",
     "keyword": "yeni film",
@@ -1088,7 +1096,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/5/3/6/1/0/753610-exhuma-0-250-0-375-crop.jpg?v=ea73b233"
   },
   {
-    "index": 137,
+    "index": 138,
     "title": "September 5",
     "year": "2024",
     "keyword": "yeni film",
@@ -1096,7 +1104,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/9/5/7/1/8/1095718-september-5-0-250-0-375-crop.jpg?v=aca2e4f5"
   },
   {
-    "index": 138,
+    "index": 139,
     "title": "The Aviator",
     "year": "2004",
     "keyword": "yeni film",
@@ -1104,7 +1112,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/2/0/7/50207-the-aviator-0-250-0-375-crop.jpg?v=254a574a"
   },
   {
-    "index": 139,
+    "index": 140,
     "title": "Alas Roban",
     "year": "2026",
     "keyword": "yeni film",
@@ -1112,7 +1120,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/3/7/4/0/2/5/1374025-alas-roban-0-250-0-375-crop.jpg?v=66d49774"
   },
   {
-    "index": 140,
+    "index": 141,
     "title": "Save the Green Planet!",
     "year": "2003",
     "keyword": "yeni film",
@@ -1120,7 +1128,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/4/3/6/45436-save-the-green-planet-0-250-0-375-crop.jpg?v=20c9bbb0"
   },
   {
-    "index": 141,
+    "index": 142,
     "title": "Jacob's Ladder",
     "year": "1990",
     "keyword": "yeni film",
@@ -1128,7 +1136,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/3/5/8/50358-jacobs-ladder-0-250-0-375-crop.jpg?v=a62b1c1b"
   },
   {
-    "index": 142,
+    "index": 143,
     "title": "Predestination",
     "year": "2014",
     "keyword": "yeni film",
@@ -1136,7 +1144,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/7/5/0/9/147509-predestination-0-250-0-375-crop.jpg?v=a8d16a5a"
   },
   {
-    "index": 143,
+    "index": 144,
     "title": "The Beast",
     "year": "2023",
     "keyword": "yeni film",
@@ -1144,7 +1152,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/2/0/4/4/8/820448-the-beast-2023-1-0-250-0-375-crop.jpg?v=67ed2dbf"
   },
   {
-    "index": 144,
+    "index": 145,
     "title": "Holy Spider",
     "year": "2022",
     "keyword": "yeni film",
@@ -1152,7 +1160,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/8/0/0/8/4/8/800848-holy-spider-0-250-0-375-crop.jpg?v=aea7252c"
   },
   {
-    "index": 145,
+    "index": 146,
     "title": "Hounds of Love",
     "year": "2016",
     "keyword": "yeni film",
@@ -1160,7 +1168,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/4/2/6/5/1/342651-hounds-of-love-0-250-0-375-crop.jpg?v=6e06d283"
   },
   {
-    "index": 146,
+    "index": 147,
     "title": "The Tribe",
     "year": "2014",
     "keyword": "yeni film",
@@ -1168,7 +1176,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/9/4/6/6/9/194669-the-tribe-2014-0-250-0-375-crop.jpg?v=aefd23f5"
   },
   {
-    "index": 147,
+    "index": 148,
     "title": "No Other Choice",
     "year": "2025",
     "keyword": "yeni film",
@@ -1176,7 +1184,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/6/5/9/5/2/565952-no-other-choice-2025-0-250-0-375-crop.jpg?v=8edc836e"
   },
   {
-    "index": 148,
+    "index": 149,
     "title": "A Tale of Two Sisters",
     "year": "2003",
     "keyword": "yeni film",
@@ -1184,7 +1192,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/9/2/5/5/49255-a-tale-of-two-sisters-0-250-0-375-crop.jpg?v=13c87144"
   },
   {
-    "index": 149,
+    "index": 150,
     "title": "Nuremberg",
     "year": "2025",
     "keyword": "yeni film",
@@ -1192,7 +1200,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/9/8/7/8/2/1098782-nuremberg-2025-0-250-0-375-crop.jpg?v=0d41d1ff"
   },
   {
-    "index": 150,
+    "index": 151,
     "title": "The Night Porter",
     "year": "1974",
     "keyword": "yeni film",
@@ -1200,7 +1208,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/5/1/5/6/35156-the-night-porter-0-250-0-375-crop.jpg?v=f748cd50"
   },
   {
-    "index": 151,
+    "index": 152,
     "title": "When We Were Kings",
     "year": "1996",
     "keyword": "yeni film",
@@ -1208,7 +1216,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/6/1/2/4/46124-when-we-were-kings-0-250-0-375-crop.jpg?v=0d4015ec"
   },
   {
-    "index": 152,
+    "index": 153,
     "title": "Jules",
     "year": "2023",
     "keyword": "yeni film",
@@ -1216,7 +1224,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/6/6/8/5/8/966858-jules-2023-0-250-0-375-crop.jpg?v=abf7a917"
   },
   {
-    "index": 153,
+    "index": 154,
     "title": "Confessions",
     "year": "2010",
     "keyword": "yeni film",
@@ -1224,7 +1232,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/8/6/6/11866-confessions-0-250-0-375-crop.jpg?v=26a7952e"
   },
   {
-    "index": 154,
+    "index": 155,
     "title": "Cannibal Mukbang",
     "year": "2023",
     "keyword": "yeni film",
@@ -1232,7 +1240,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/6/3/9/6/3/1063963-cannibal-mukbang-0-250-0-375-crop.jpg?v=9e0245c9"
   },
   {
-    "index": 155,
+    "index": 156,
     "title": "Caligula",
     "year": "1979",
     "keyword": "yeni film",
@@ -1240,7 +1248,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/1/4/4/47144-caligula-0-250-0-375-crop.jpg?v=e0b95c89"
   },
   {
-    "index": 156,
+    "index": 157,
     "title": "Mold",
     "year": "2012",
     "keyword": "yeni film",
@@ -1248,7 +1256,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/2/9/1/9/102919-mold-0-250-0-375-crop.jpg?v=4bc4fee0"
   },
   {
-    "index": 157,
+    "index": 158,
     "title": "Motherland",
     "year": "2015",
     "keyword": "yeni film",
@@ -1256,7 +1264,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/9/4/6/4/8/294648-motherland-2015-1-0-250-0-375-crop.jpg?v=2c7f8f13"
   },
   {
-    "index": 158,
+    "index": 159,
     "title": "Dinner for Few",
     "year": "2015",
     "keyword": "yeni film",
@@ -1264,7 +1272,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/7/9/2/4/9/279249-dinner-for-few-0-250-0-375-crop.jpg?v=65cd2373"
   },
   {
-    "index": 159,
+    "index": 160,
     "title": "Across 110th Street",
     "year": "1972",
     "keyword": "yeni film",
@@ -1272,7 +1280,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/7/1/7/4/37174-across-110th-street-0-250-0-375-crop.jpg?v=23ccd3b7"
   },
   {
-    "index": 160,
+    "index": 161,
     "title": "The Love Witch",
     "year": "2016",
     "keyword": "yeni film",
@@ -1280,7 +1288,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/0/9/5/5/5/309555-the-love-witch-0-250-0-375-crop.jpg?v=9909166a"
   },
   {
-    "index": 161,
+    "index": 162,
     "title": "Case 39",
     "year": "2009",
     "keyword": "yeni film",
@@ -1288,7 +1296,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/3/7/4/3/33743-case-39-0-250-0-375-crop.jpg?v=4ea00361"
   },
   {
-    "index": 162,
+    "index": 163,
     "title": "Kill List",
     "year": "2011",
     "keyword": "yeni film",
@@ -1296,7 +1304,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/1/1/4/6/61146-kill-list-0-250-0-375-crop.jpg?v=972facb3"
   },
   {
-    "index": 163,
+    "index": 164,
     "title": "The Pillow Book",
     "year": "1995",
     "keyword": "yeni film",
@@ -1304,7 +1312,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/5/3/4/0/35340-the-pillow-book-0-250-0-375-crop.jpg?v=038c6173"
   },
   {
-    "index": 164,
+    "index": 165,
     "title": "The Player",
     "year": "1992",
     "keyword": "yeni film",
@@ -1312,7 +1320,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/6/2/6/3/46263-the-player-0-250-0-375-crop.jpg?v=7b429b24"
   },
   {
-    "index": 165,
+    "index": 166,
     "title": "Teeth",
     "year": "2015",
     "keyword": "yeni film",
@@ -1320,7 +1328,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/4/3/256543-teeth-2015-0-250-0-375-crop.jpg?v=61fa1005"
   },
   {
-    "index": 166,
+    "index": 167,
     "title": "A Monster in Paris",
     "year": "2011",
     "keyword": "yeni film",
@@ -1328,7 +1336,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/3/9/1/7/63917-a-monster-in-paris-0-250-0-375-crop.jpg?v=4b39c7c5"
   },
   {
-    "index": 167,
+    "index": 168,
     "title": "Kes",
     "year": "1969",
     "keyword": "yeni film",
@@ -1336,7 +1344,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/3/9/3/4/43934-kes-0-250-0-375-crop.jpg?v=a0249279"
   },
   {
-    "index": 168,
+    "index": 169,
     "title": "The Untamed",
     "year": "2016",
     "keyword": "yeni film",
@@ -1344,7 +1352,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/2/2/3/5/5/322355-the-untamed-0-250-0-375-crop.jpg?v=194d80c3"
   },
   {
-    "index": 169,
+    "index": 170,
     "title": "Knife+Heart",
     "year": "2018",
     "keyword": "yeni film",
@@ -1352,7 +1360,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/0/7/2/0/6/407206-knife-heart-0-250-0-375-crop.jpg?v=f620dd2a"
   },
   {
-    "index": 170,
+    "index": 171,
     "title": "The Bay",
     "year": "2012",
     "keyword": "yeni film",
@@ -1360,7 +1368,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/9/6/7/6/8/96768-the-bay-0-250-0-375-crop.jpg?v=5196ad59"
   },
   {
-    "index": 171,
+    "index": 172,
     "title": "Rupture",
     "year": "2016",
     "keyword": "yeni film",
@@ -1368,7 +1376,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/7/6/2/8/0/276280-rupture-2016-0-250-0-375-crop.jpg?v=1ab76edb"
   },
   {
-    "index": 172,
+    "index": 173,
     "title": "Black Hawk Down",
     "year": "2001",
     "keyword": "yeni film",
@@ -1376,7 +1384,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/2/9/7/51297-black-hawk-down-0-250-0-375-crop.jpg?v=601be2a8"
   },
   {
-    "index": 173,
+    "index": 174,
     "title": "The Neon Demon",
     "year": "2016",
     "keyword": "yeni film",
@@ -1384,7 +1392,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/2/8/4/8/2/228482-the-neon-demon-0-250-0-375-crop.jpg?v=98b5957a"
   },
   {
-    "index": 174,
+    "index": 175,
     "title": "Cloud Atlas",
     "year": "2012",
     "keyword": "yeni film",
@@ -1392,7 +1400,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/9/9/9/8/69998-cloud-atlas-0-250-0-375-crop.jpg?v=26a8733a"
   },
   {
-    "index": 175,
+    "index": 176,
     "title": "Mars Needs Moms",
     "year": "2011",
     "keyword": "yeni film",
@@ -1400,7 +1408,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/5/3/4/8/15348-mars-needs-moms-0-250-0-375-crop.jpg?v=c77067d5"
   },
   {
-    "index": 176,
+    "index": 177,
     "title": "Anything for Jackson",
     "year": "2020",
     "keyword": "yeni film",
@@ -1408,7 +1416,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/5/6/4/9/6/656496-anything-for-jackson-0-250-0-375-crop.jpg?v=8ff85423"
   },
   {
-    "index": 177,
+    "index": 178,
     "title": "The Wizard of Oz",
     "year": "1939",
     "keyword": "yeni film",
@@ -1416,7 +1424,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/4/9/4/51494-the-wizard-of-oz-1939-0-250-0-375-crop.jpg?v=e8bad426"
   },
   {
-    "index": 178,
+    "index": 179,
     "title": "Dobermann",
     "year": "1997",
     "keyword": "yeni film",
@@ -1424,7 +1432,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/6/3/1/6/46316-dobermann-0-250-0-375-crop.jpg?v=e2ef9c4c"
   },
   {
-    "index": 179,
+    "index": 180,
     "title": "Noroi: The Curse",
     "year": "2005",
     "keyword": "yeni film",
@@ -1432,7 +1440,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/8/3/6/0/38360-noroi-the-curse-0-250-0-375-crop.jpg?v=2f624666"
   },
   {
-    "index": 180,
+    "index": 181,
     "title": "Takva: A Man's Fear of God",
     "year": "2006",
     "keyword": "yeni film",
@@ -1440,7 +1448,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/9/0/9/7/49097-takva-a-mans-fear-of-god-0-250-0-375-crop.jpg?v=a84272f1"
   },
   {
-    "index": 181,
+    "index": 182,
     "title": "Uncle Sam",
     "year": "1996",
     "keyword": "yeni film",
@@ -1448,7 +1456,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/6/9/2/4/46924-uncle-sam-0-250-0-375-crop.jpg?v=b3ad2cd3"
   },
   {
-    "index": 182,
+    "index": 183,
     "title": "Misery",
     "year": "1990",
     "keyword": "yeni film",
@@ -1456,7 +1464,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/8/4/6/50846-misery-0-250-0-375-crop.jpg?v=2f7cc2cd"
   },
   {
-    "index": 183,
+    "index": 184,
     "title": "Delicatessen",
     "year": "1991",
     "keyword": "yeni film",
@@ -1464,7 +1472,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/2/6/0/51260-delicatessen-0-250-0-375-crop.jpg?v=2cf45031"
   },
   {
-    "index": 184,
+    "index": 185,
     "title": "The Hand That Rocks the Cradle",
     "year": "1992",
     "keyword": "yeni film",
@@ -1472,7 +1480,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/6/1/8/45618-the-hand-that-rocks-the-cradle-0-250-0-375-crop.jpg?v=c3554da3"
   },
   {
-    "index": 185,
+    "index": 186,
     "title": "Candyman",
     "year": "1992",
     "keyword": "yeni film",
@@ -1480,7 +1488,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/0/7/1/47071-candyman-0-250-0-375-crop.jpg?v=4d7bdd49"
   },
   {
-    "index": 186,
+    "index": 187,
     "title": "The River Wild",
     "year": "1994",
     "keyword": "yeni film",
@@ -1488,7 +1496,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/7/4/4/9/47449-the-river-wild-0-250-0-375-crop.jpg?v=25a6abae"
   },
   {
-    "index": 187,
+    "index": 188,
     "title": "Judgment at Nuremberg",
     "year": "1961",
     "keyword": "yeni film",
@@ -1496,7 +1504,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/3/3/1/51331-judgment-at-nuremberg-0-250-0-375-crop.jpg?v=401e7175"
   },
   {
-    "index": 188,
+    "index": 189,
     "title": "The Good Lie",
     "year": "2014",
     "keyword": "yeni film",
@@ -1504,7 +1512,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/7/4/9/4/6/174946-the-good-lie-2014-0-250-0-375-crop.jpg?v=2516c3fd"
   },
   {
-    "index": 189,
+    "index": 190,
     "title": "Made in Britain",
     "year": "1983",
     "keyword": "yeni film",
@@ -1512,7 +1520,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/0/8/3/9/30839-made-in-britain-0-250-0-375-crop.jpg?v=358a0d5f"
   },
   {
-    "index": 190,
+    "index": 191,
     "title": "A Prophet",
     "year": "2009",
     "keyword": "yeni film",
@@ -1520,7 +1528,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/8/3/2/0/38320-a-prophet-0-250-0-375-crop.jpg?v=089dbb8b"
   },
   {
-    "index": 191,
+    "index": 192,
     "title": "The Fifth Seal",
     "year": "1976",
     "keyword": "yeni film",
@@ -1528,7 +1536,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/4/1/2/0/64120-the-fifth-seal-0-250-0-375-crop.jpg?v=345a7d24"
   },
   {
-    "index": 192,
+    "index": 193,
     "title": "Terrified",
     "year": "2017",
     "keyword": "yeni film",
@@ -1536,7 +1544,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/1/9/9/7/9/419979-terrified-2017-0-250-0-375-crop.jpg?v=70afc609"
   },
   {
-    "index": 193,
+    "index": 194,
     "title": "ME!ME!ME!",
     "year": "2014",
     "keyword": "yeni film",
@@ -1544,7 +1552,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/0/5/9/7/7/705977-mememe-0-250-0-375-crop.jpg?v=dda99f6d"
   },
   {
-    "index": 194,
+    "index": 195,
     "title": "RocknRolla",
     "year": "2008",
     "keyword": "yeni film",
@@ -1552,7 +1560,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/3/5/7/8/43578-rocknrolla-0-250-0-375-crop.jpg?v=05de75c4"
   },
   {
-    "index": 195,
+    "index": 196,
     "title": "Come and See",
     "year": "1985",
     "keyword": "yeni film",
@@ -1560,7 +1568,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/6/1/9/2/36192-come-and-see-0-250-0-375-crop.jpg?v=0fd90d45"
   },
   {
-    "index": 196,
+    "index": 197,
     "title": "WeCrashed",
     "year": "2022",
     "keyword": "yeni film",
@@ -1576,7 +1584,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/6/0/6/51606-monster-0-250-0-375-crop.jpg?v=d0cb1abf"
   },
   {
-    "index": 198,
+    "index": 199,
     "title": "These Final Hours",
     "year": "2013",
     "keyword": "yeni film",
@@ -1584,7 +1592,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/4/3/1/9/3/143193-these-final-hours-0-250-0-375-crop.jpg?v=f3ce5b11"
   },
   {
-    "index": 199,
+    "index": 200,
     "title": "The Empty Man",
     "year": "2020",
     "keyword": "yeni film",
@@ -1592,7 +1600,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/4/6/2/6/9/446269-the-empty-man-0-250-0-375-crop.jpg?v=f69701be"
   },
   {
-    "index": 200,
+    "index": 201,
     "title": "The Blair Witch Project",
     "year": "1999",
     "keyword": "yeni film",
@@ -1600,7 +1608,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/0/1/5/9/50159-the-blair-witch-project-0-250-0-375-crop.jpg?v=5949d100"
   },
   {
-    "index": 201,
+    "index": 202,
     "title": "İçimdeki İnsan",
     "year": "2015",
     "keyword": "yeni film",
@@ -1608,7 +1616,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/8/5/6/5/6/385656-icimdeki-insan-0-250-0-375-crop.jpg?v=6db538fe"
   },
   {
-    "index": 202,
+    "index": 203,
     "title": "Hardcore Henry",
     "year": "2015",
     "keyword": "yeni film",
@@ -1616,7 +1624,7 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/5/2/4/4/4/252444-hardcore-henry-0-250-0-375-crop.jpg?v=68b94a94"
   },
   {
-    "index": 203,
+    "index": 204,
     "title": "Brand New Cherry Flavor",
     "year": "2021",
     "keyword": "yeni film",
@@ -1624,20 +1632,12 @@ window.MOVIES = [
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/7/7/1/0/6/2/771062-brand-new-cherry-flavor-0-250-0-375-crop.jpg?v=5c16c785"
   },
   {
-    "index": 204,
+    "index": 205,
     "title": "The Slumber Party Massacre",
     "year": "1982",
     "keyword": "yeni film",
     "summary": "yeni eklendi",
     "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/4/4/8/7/34487-the-slumber-party-massacre-0-250-0-375-crop.jpg?v=9749ee0d"
-  },
-  {
-    "index": 205,
-    "title": "The Fall of the House of Usher",
-    "year": "2023",
-    "keyword": "yeni film",
-    "summary": "yeni eklendi",
-    "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/7/1/3/1/2/1071312-the-fall-of-the-house-of-usher-2023-0-250-0-375-crop.jpg?v=ad867045"
   },
   {
     "index": 206,
